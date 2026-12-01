@@ -1,0 +1,8 @@
+torch
+transformers
+accelerate
+pandas
+openpyxl
+scikit-learn
+scipy
+tqdm
