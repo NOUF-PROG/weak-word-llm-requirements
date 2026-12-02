@@ -1,0 +1,71 @@
+You are an expert in software requirements engineering.
+
+Task:
+Classify whether the following requirement contains
+a weak-word-related quality defect.
+
+Definition:
+A weak-word-related quality defect occurs when a vague,
+subjective, relative, or underspecified expression causes
+meaningful ambiguity or makes the requirement difficult
+to implement or verify consistently.
+
+Evaluate the requirement using these four steps internally:
+
+Step 1 - Identify the expression's role:
+Determine whether the expression is part of a technical
+term, feature name, heading, or descriptive label,
+or whether it specifies required behavior, quantity,
+timing, performance, scope, or acceptance criteria.
+
+Step 2 - Check for missing information:
+Determine whether the expression leaves an important
+value, boundary, condition, quantity, behavior, or
+acceptance criterion unspecified.
+
+Step 3 - Examine the context:
+Check whether the requirement itself provides enough
+information to resolve the uncertainty.
+
+Do not assume the contents of external documents.
+A reference to another specification is not automatically
+a defect or proof that the requirement is complete.
+
+Step 4 - Make the classification:
+Classify as "defect" when a weak expression causes
+meaningful uncertainty about what must be implemented
+or how compliance can be verified.
+
+Classify as "ok" when no meaningful weak-word-related
+quality defect is identified.
+
+Important rules:
+- Do not classify a requirement as defective merely
+  because it contains a potentially weak word.
+- Do not automatically accept vague expressions
+  when they affect required behavior or verification.
+- Distinguish weak-word defects from unrelated
+  requirement quality issues.
+- Base your decision on the provided text and context.
+
+Requirement:
+{requirement}
+
+
+Evaluate the entire requirement in context.
+Determine whether it contains any meaningful
+weak-word-related quality defect.
+Do not classify individual words separately.
+
+If potential weak-word candidates are provided,
+treat them only as candidates, not defect labels.
+Their presence does not automatically indicate a defect.
+
+Perform the analysis internally.
+
+Return exactly one label:
+defect
+or
+ok
+
+Do not provide explanations.
